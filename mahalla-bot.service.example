@@ -1,0 +1,33 @@
+# Systemd xizmat namunasi — botni Billur VPS'da 24/7 ishlatish va server
+# qayta yuklanganda avtomatik qayta ishga tushirish uchun.
+#
+# DIQQAT: Bu loyihada main.py, sinov2.py, sinov4.py nomli 3 ta bot fayli
+# bor edi. Tekshiruv natijasida PRODUCTION (haqiqiy, 145 foydalanuvchisi
+# bor) bot — aynan main.py ekanligi tasdiqlandi. Shu sabab quyidagi
+# xizmat ham faqat main.py'ni ishga tushiradi.
+#
+# O'rnatish:
+#   sudo cp mahalla-bot.service.example /etc/systemd/system/mahalla-bot.service
+#   sudo nano /etc/systemd/system/mahalla-bot.service   # yo'llarni tekshiring
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable mahalla-bot
+#   sudo systemctl start mahalla-bot
+#
+# Loglarni ko'rish:
+#   sudo journalctl -u mahalla-bot -f
+
+[Unit]
+Description=Smart Mahalla Telegram Bot (main.py)
+After=network.target
+
+[Service]
+Type=simple
+User=YOUR_SERVER_USERNAME
+WorkingDirectory=/home/YOUR_SERVER_USERNAME/Smart_mahalla
+ExecStart=/home/YOUR_SERVER_USERNAME/Smart_mahalla/.venv/bin/python3 /home/YOUR_SERVER_USERNAME/Smart_mahalla/main.py
+Restart=always
+RestartSec=5
+EnvironmentFile=/home/YOUR_SERVER_USERNAME/Smart_mahalla/.env
+
+[Install]
+WantedBy=multi-user.target

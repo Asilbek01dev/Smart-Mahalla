@@ -1,0 +1,338 @@
+[
+  {
+    "user_id": 1047217990,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "uz"
+    },
+    "timestamp": "2026-03-28T04:11:03.290942"
+  },
+  {
+    "user_id": 5896181336,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "uz"
+    },
+    "timestamp": "2026-04-02T12:50:24.232003"
+  },
+  {
+    "user_id": 5896181336,
+    "action_type": "mahalla_request",
+    "data": {
+      "tuman_kodi": "nukus_shahar",
+      "lang": "uz"
+    },
+    "timestamp": "2026-04-02T12:50:57.643455"
+  },
+  {
+    "user_id": 797358421,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "uz"
+    },
+    "timestamp": "2026-04-07T04:30:56.134519"
+  },
+  {
+    "user_id": 7321192178,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "uz"
+    },
+    "timestamp": "2026-04-07T05:57:02.073756"
+  },
+  {
+    "user_id": 5508522435,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "uz"
+    },
+    "timestamp": "2026-04-07T11:15:01.957226"
+  },
+  {
+    "user_id": 1661244635,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "uz"
+    },
+    "timestamp": "2026-04-07T17:19:18.617087"
+  },
+  {
+    "user_id": 1661244635,
+    "action_type": "mahalla_request",
+    "data": {
+      "tuman_kodi": "xojayli",
+      "lang": "uz"
+    },
+    "timestamp": "2026-04-07T17:19:28.467965"
+  },
+  {
+    "user_id": 1661244635,
+    "action_type": "mahalla_details",
+    "data": {
+      "tuman_kodi": "xojayli",
+      "lang": "uz",
+      "mahalla_index": 24
+    },
+    "timestamp": "2026-04-07T17:19:32.468015"
+  },
+  {
+    "user_id": 280102314,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "uz"
+    },
+    "timestamp": "2026-04-08T06:49:58.735851"
+  },
+  {
+    "user_id": 6300287449,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "uz"
+    },
+    "timestamp": "2026-04-08T09:37:59.398917"
+  },
+  {
+    "user_id": 708365845,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "uz"
+    },
+    "timestamp": "2026-05-06T06:49:44.503166"
+  },
+  {
+    "user_id": 1052898648,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "ru"
+    },
+    "timestamp": "2026-05-07T12:52:01.365765"
+  },
+  {
+    "user_id": 1052898648,
+    "action_type": "mahalla_request",
+    "data": {
+      "tuman_kodi": "beruniy",
+      "lang": "ru"
+    },
+    "timestamp": "2026-05-07T12:52:20.590694"
+  },
+  {
+    "user_id": 1052898648,
+    "action_type": "mahalla_details",
+    "data": {
+      "tuman_kodi": "beruniy",
+      "lang": "ru",
+      "mahalla_index": 17
+    },
+    "timestamp": "2026-05-07T12:52:25.108017"
+  },
+  {
+    "user_id": 5541062534,
+    "action_type": "error_recovery",
+    "data": {
+      "callback_data": "admin_back"
+    },
+    "timestamp": "2026-06-25T13:24:14.300472"
+  },
+  {
+    "user_id": 6779828814,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "uz"
+    },
+    "timestamp": "2026-06-27T11:52:46.542400"
+  },
+  {
+    "user_id": 6779828814,
+    "action_type": "mahalla_request",
+    "data": {
+      "tuman_kodi": "bozatov",
+      "lang": "uz"
+    },
+    "timestamp": "2026-06-27T11:54:15.921336"
+  },
+  {
+    "user_id": 6779828814,
+    "action_type": "mahalla_details",
+    "data": {
+      "tuman_kodi": "bozatov",
+      "lang": "uz",
+      "mahalla_index": 4
+    },
+    "timestamp": "2026-06-27T11:54:18.972816"
+  },
+  {
+    "user_id": 6053699804,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "uz"
+    },
+    "timestamp": "2026-07-03T12:10:50.325626"
+  },
+  {
+    "user_id": 8414157333,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "uz"
+    },
+    "timestamp": "2026-07-08T18:35:20.192211"
+  },
+  {
+    "user_id": 5541062534,
+    "action_type": "mahalla_request",
+    "data": {
+      "tuman_kodi": "xojayli",
+      "lang": "uz"
+    },
+    "timestamp": "2026-07-12T18:09:13.534592"
+  },
+  {
+    "user_id": 5541062534,
+    "action_type": "mahalla_details",
+    "data": {
+      "tuman_kodi": "xojayli",
+      "lang": "uz",
+      "mahalla_index": 25
+    },
+    "timestamp": "2026-07-12T18:09:14.584314"
+  },
+  {
+    "user_id": 1826617615,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "uz"
+    },
+    "timestamp": "2026-07-13T19:42:19.959600"
+  },
+  {
+    "user_id": 8938542194,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "uz"
+    },
+    "timestamp": "2026-07-14T07:22:00.650039"
+  },
+  {
+    "user_id": 5643108345,
+    "action_type": "mahalla_request",
+    "data": {
+      "tuman_kodi": "nukus_shahar",
+      "lang": "ru"
+    },
+    "timestamp": "2026-07-30T11:05:31.818541"
+  },
+  {
+    "user_id": 5643108345,
+    "action_type": "mahalla_details",
+    "data": {
+      "tuman_kodi": "nukus_shahar",
+      "lang": "ru",
+      "mahalla_index": 55
+    },
+    "timestamp": "2026-07-30T11:05:41.786996"
+  },
+  {
+    "user_id": 6133381296,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "uz"
+    },
+    "timestamp": "2026-07-31T07:48:50.261360"
+  },
+  {
+    "user_id": 6133381296,
+    "action_type": "mahalla_request",
+    "data": {
+      "tuman_kodi": "xojayli",
+      "lang": "uz"
+    },
+    "timestamp": "2026-07-31T07:49:03.438666"
+  },
+  {
+    "user_id": 5541062534,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "uz"
+    },
+    "timestamp": "2026-07-31T16:34:09.806251"
+  },
+  {
+    "user_id": 1826617615,
+    "action_type": "mahalla_request",
+    "data": {
+      "tuman_kodi": "ellikqala",
+      "lang": "uz"
+    },
+    "timestamp": "2026-07-31T16:43:29.361155"
+  },
+  {
+    "user_id": 1826617615,
+    "action_type": "mahalla_details",
+    "data": {
+      "tuman_kodi": "ellikqala",
+      "lang": "uz",
+      "mahalla_index": 14
+    },
+    "timestamp": "2026-07-31T16:43:39.308400"
+  },
+  {
+    "user_id": 5033545238,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "uz"
+    },
+    "timestamp": "2026-08-04T05:16:22.799926"
+  },
+  {
+    "user_id": 5033545238,
+    "action_type": "mahalla_request",
+    "data": {
+      "tuman_kodi": "moynoq",
+      "lang": "uz"
+    },
+    "timestamp": "2026-08-04T05:17:09.757447"
+  },
+  {
+    "user_id": 7429738168,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "uz"
+    },
+    "timestamp": "2026-08-04T05:17:19.097398"
+  },
+  {
+    "user_id": 7429738168,
+    "action_type": "mahalla_request",
+    "data": {
+      "tuman_kodi": "xojayli",
+      "lang": "uz"
+    },
+    "timestamp": "2026-08-04T05:18:33.227101"
+  },
+  {
+    "user_id": 7429738168,
+    "action_type": "mahalla_details",
+    "data": {
+      "tuman_kodi": "xojayli",
+      "lang": "uz",
+      "mahalla_index": 0
+    },
+    "timestamp": "2026-08-04T05:18:38.035031"
+  },
+  {
+    "user_id": 7693590612,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "uz"
+    },
+    "timestamp": "2026-08-06T14:35:30.246497"
+  },
+  {
+    "user_id": 7688583470,
+    "action_type": "language_selection",
+    "data": {
+      "lang": "uz"
+    },
+    "timestamp": "2026-08-08T11:07:49.075484"
+  }
+]
